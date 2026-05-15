@@ -1,23 +1,24 @@
-# Ejercicio 1: Clasificación de Paquetes
-# Los códigos llegan en formato AÑO-CATEGORÍA-PAÍS, ejemplo: 2024-TECNOLOGIA-SV
+## Ejercicio 1: Clasificación de Paquetes
 
-# Le pedimos al usuario que escriba el código de rastreo
+Este programa recibe un código de rastreo en formato AÑO-CATEGORÍA-PAÍS,
+extrae la categoría con slicing y determina si la ruta es local o internacional.
 
-etiqueta = input("Ingrese el código de rastreo (formato AÑO-CATEGORÍA-PAÍS): ")
+### ¿Cómo funciona?
+- Valida que la entrada no esté vacía
+- Extrae la categoría usando `.split()`
+- Usa operador ternario para definir la ruta
 
-# Antes de hacer cualquier cosa, nos aseguramos que no nos mandaron algo vacío
+### Código
+```python
+etiqueta = input("Ingrese el código de rastreo: ")
 
 if etiqueta == "" or etiqueta is None:
-    print("Error: el código de rastreo está vacío. No hay nada que procesar.")
+    print("Error: el código está vacío.")
 else:
-    # Partimos el código por los guiones y agarramos la parte del medio, que es la categoría
-
     partes = etiqueta.split("-")
     categoria = partes[1]
     print(f"Categoría detectada: {categoria}")
 
-    # Si el código termina en "SV" es local, de lo contrario va para afuera
-
     ruta = "Ruta Local" if etiqueta.endswith("SV") else "Ruta Internacional"
     print(f"Tipo de ruta: {ruta}")
-
+```
