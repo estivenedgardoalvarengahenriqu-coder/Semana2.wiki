@@ -30,3 +30,14 @@ for registro in range(1, 51):
 ```
 
 ### Ejemplo de salida
+
+```
+Procesando registro ID: 1
+Procesando registro ID: 2
+Procesando registro ID: 4
+Procesando registro ID: 5
+Procesando registro ID: 7
+Procesando registro ID: 8
+...
+¡Alerta! Brecha de seguridad detectada en registro 42. Proceso detenido.
+```
