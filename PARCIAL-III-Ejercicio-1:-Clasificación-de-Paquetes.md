@@ -22,3 +22,12 @@ else:
     ruta = "Ruta Local" if etiqueta.endswith("SV") else "Ruta Internacional"
     print(f"Tipo de ruta: {ruta}")
 ```
+### Ejemplo de uso
+
+| Entrada | Salida |
+|---|---|
+| `2024-TECNOLOGIA-SV` | Categoría: TECNOLOGIA / Ruta Local |
+| `2024-ROPA-ES` | Categoría: ROPA / Ruta Internacional |
+| *(vacío)* | Error: el código de rastreo está vacío |
+
+---
